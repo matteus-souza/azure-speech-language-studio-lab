@@ -1,0 +1,137 @@
+# Azure Keys e Secrets
+*.key
+.env
+secrets/
+config/local.json
+*.subscription
+
+# Audio Files (muito grandes para Git)
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.flac
+*.ogg
+examples/speech-samples/*.wav
+examples/speech-samples/*.mp3
+examples/speech-samples/*.mp4
+
+# Screenshots grandes (opcionalmente inclua apenas thumbnails)
+assets/screenshots/*.png
+assets/screenshots/*.jpg
+assets/screenshots/*.jpeg
+assets/screenshots/*.gif
+
+# Logs
+logs/
+*.log
+debug.log
+error.log
+access.log
+
+# Dependências Python
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dependências Node.js (se usar)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Arquivos temporários
+temp/
+tmp/
+*.tmp
+*.temp
+*.cache
+
+# Resultados de testes privados
+results/private/
+results/sensitive/
+results/**/private/
+
+# Backup files
+*.bak
+*.backup
+*~
+*.orig
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE e Editores
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+*~
+.sublime-workspace
+.sublime-project
+
+# Output directories
+outputs/
+generated/
+builds/
+dist/
+target/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Azure specific
+.azure/
+azure.auth
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Large binary files
+*.bin
+*.exe
+*.dll
+
+# Personal notes (keep template versions)
+personal-notes/
+my-experiments/
+private-tests/
+
+# API response caches
+api-cache/
+response-cache/
+
+# Configuration files with sensitive data
+config.json
+local-config.json
+production.json
